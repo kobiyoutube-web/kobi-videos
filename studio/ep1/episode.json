@@ -1,0 +1,7 @@
+{"intro":["Hi friends! I'm Kobi!","When I eat, I change colour!"],
+"foods":[
+{"kind":"banana","ask":"Ooh, a banana! What colour will I be?","say":"Yellow! I'm yellow!","word":"YELLOW","col":"yellow"},
+{"kind":"tomato","ask":"Look! A tomato! What colour now?","say":"Red! I'm red!","word":"RED","col":"red"},
+{"kind":"grapes","ask":"Mmm, grapes! Can you guess?","say":"Purple! I'm purple!","word":"PURPLE","col":"purple"},
+{"kind":"all","ask":"Uh oh! What if I eat them all together?","say":"Wow! I'm a rainbow!","word":"RAINBOW!","col":"rainbow","wait":1.7}],
+"outro":["What colour do you like?","Bye bye, friends!"]}
