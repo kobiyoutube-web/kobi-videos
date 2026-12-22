@@ -17,3 +17,8 @@ Tools that draw, voice and score the Kobi the Chameleon videos.
 - Ages 2 to 5. Kind, calm, clear. Pause so children can answer. No fear, no ads, no brands, no asking children to subscribe.
 - Every video has its own idea, place and ending. Never swap the props on an old video and call it new: YouTube can refuse to monetize repetitive channels.
 - British spelling. Always marked "made for kids". Uploaded as private; only David makes them public.
+
+## Posting
+- Slots are Mon, Wed, Fri (Shorts) and Sat (story), 16:00 Accra. Windsor.ai's free plan allows 1 YouTube upload a day, so each video goes up on its own morning.
+- `queue.json` holds every video still to post. `approved` becomes true only after David says yes to that video in chat. Never set it for any other reason, and never upload an entry where it is false.
+- YouTube account in Windsor.ai: connector `youtube`, account `246450`. category_id 27, made_for_kids true.
