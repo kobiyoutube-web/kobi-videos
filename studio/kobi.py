@@ -101,6 +101,8 @@ def face(c,col,s):
     m=s['mouth'];ink=(.36,.10,.16)
     if s.get('puff'):
         c.set_source_rgb(*ink);c.set_line_width(11);c.set_line_cap(C.LINE_CAP_ROUND);w=8*sin(s['t']*22);c.move_to(-20,94+w);c.curve_to(15,76-w,55,112+w,90,94-w);c.stroke()
+    elif s.get('sad') and m<.08:
+        c.set_source_rgb(*ink);c.set_line_width(12);c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(-30,106);c.curve_to(0,76,70,76,98,104);c.stroke()
     elif m<.08:
         c.set_source_rgb(*ink);c.set_line_width(12);c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(-62,74);c.curve_to(-20,138,90,138,128,70);c.stroke()
     else:

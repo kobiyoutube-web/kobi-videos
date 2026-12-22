@@ -1,13 +1,19 @@
 # Kobi studio
-Draws and voices Kobi the Chameleon videos.
+Tools that draw, voice and score the Kobi the Chameleon videos.
 
-Setup: `pip install kokoro-onnx soundfile cairocffi scipy fonttools brotli`, the Baloo 2 ExtraBold font (npm `@fontsource/baloo-2`),
-and the voice files `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from the thewh1teagle/kokoro-onnx release `model-files-v1.0`
-(audio.py expects them at /home/claude/voice/kokoro.onnx and voices.bin).
+1. `bash studio/setup.sh` (once per machine)
+2. In `studio/`, copy the closest `ep_*.py` and write a new `script()` (voice, sounds, marks) and `make()` (drawing).
+3. `python3 ep_x.py audio`, then `python3 ep_x.py stills 1 mark+.5 ...` (pictures land in `build/<name>/`), look at them, then `python3 ep_x.py render` (saves to `videos/`).
 
-1. Write `epN/episode.json` (see ep1).
-2. `python3 audio.py epN`, then ffmpeg loudnorm I=-15 TP=-1.5 to `epN/mix.wav`.
-3. `python3 scene.py epN stills 2 10 30` to preview, then `python3 scene.py epN START END out.mp4` for frames.
-4. Join with mix.wav.
+- Shorts: 1080x1920, 25 to 50 seconds. Stories: 1920x1080, 90 seconds or longer.
+- `kit.py` holds props, places, friends, sounds and music. `kobi.py` is Kobi. Ep 1 used the older `scene.py`.
+- Keep words clear of Kobi's face and out of the bottom fifth and right edge of Shorts.
 
-ep1 is the "guess the colour" format. Every video needs its own story or idea: do not just swap the fruit.
+## The cast
+- **Kobi**: chameleon, changes colour with what he eats or feels, always wears a kente scarf.
+- **Esi**: small teal bird, kente headband, cheerful, sometimes cheeky.
+
+## House rules
+- Ages 2 to 5. Kind, calm, clear. Pause so children can answer. No fear, no ads, no brands, no asking children to subscribe.
+- Every video has its own idea, place and ending. Never swap the props on an old video and call it new: YouTube can refuse to monetize repetitive channels.
+- British spelling. Always marked "made for kids". Uploaded as private; only David makes them public.
